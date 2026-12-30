@@ -4,7 +4,13 @@
 
 The project website is `index.html`. To publish it with GitHub Pages, open the repository's **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, then save. GitHub documents the publishing options here: <https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site>.
 
-A personal, safe baseline for Fortnite on Windows with an AMD Radeon RX 7700 series GPU and controller. The exact GPU model was not confirmed. The goal is stable frame pacing, responsive input, and a steadier home connection.
+A personal Fortnite optimization toolkit for Windows and controller. The goal is the lowest practical local input delay and highest stable FPS. No utility can guarantee zero latency or reduce the distance to an online game server.
+
+## Windows utility
+
+Download `Fortnite-Tweaks.ps1` from the repository and run it in PowerShell. Choose **1** to save your current Windows settings and apply the profile, **2** to restore the saved settings, or **3** to check an Epic ping endpoint. The profile enables Windows Game Mode, disables background game capture, and selects the High Performance power plan only if Windows already provides it. That plan may use more power and create more heat. The tool does not edit Fortnite files, controller drivers, or network stack settings.
+
+The script changes values under your Windows user account and saves a backup at `%LOCALAPPDATA%\FortnitePerformanceToolkit\backup.json`. Run Restore to return the saved values and power plan. The profile may produce little or no measurable FPS change; compare in a busy match before deciding whether to keep it.
 
 ## Fortnite settings
 
@@ -24,7 +30,7 @@ Epic's help page explains how to enable Performance Mode: <https://www.epicgames
 
 ### AMD Software
 
-Install the current driver from AMD's official RX 7700 XT page: <https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7700-xt.html>
+Check the exact GPU model and get its current driver from AMD's official driver page: <https://www.amd.com/en/support/download/drivers.html>
 
 In AMD Software, create a Fortnite game profile and try **Radeon Anti-Lag: On**. Keep other latency and frame-generation features off while comparing so you can tell which setting changes the result. AMD describes Anti-Lag here: <https://www.amd.com/en/resources/support-articles/faqs/DH3-033.html>
 

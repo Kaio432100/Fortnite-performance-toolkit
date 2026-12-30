@@ -75,18 +75,18 @@
     <section class="hero" aria-labelledby="title">
       <div>
         <div class="eyebrow">Your PC profile · Windows + Radeon</div>
-        <h1 id="title">Play smooth.<br><span>Keep it simple.</span></h1>
-        <p class="lede">A personal Fortnite setup page for fast frames, responsive controller play, and a steady connection.</p>
-        <div class="actions"><a class="button primary" href="#setup">View your setup <span aria-hidden="true">↓</span></a><a class="button" href="#network">Check connection</a></div>
+        <h1 id="title">Low delay.<br><span>High stable FPS.</span></h1>
+        <p class="lede">A small Windows toolkit for reversible local gaming tweaks, plus a clear check for your Fortnite connection.</p>
+        <div class="actions"><a class="button primary" href="Fortnite-Tweaks.ps1" download>Download Windows tool <span aria-hidden="true">↓</span></a><a class="button" href="#setup">See what it changes</a></div>
       </div>
       <aside class="hero-card" aria-label="Current performance">
-        <div class="card-head"><span>YOUR CURRENT READINGS</span><span class="status"><i class="dot"></i> LOOKING GOOD</span></div>
+        <div class="card-head"><span>YOUR CURRENT READINGS</span><span class="status"><i class="dot"></i> STRONG BASELINE</span></div>
         <div class="stats">
           <div class="stat"><strong>400</strong><span>FPS reported</span></div>
           <div class="stat"><strong>15<span style="font-size:13px"> ms</span></strong><span>Ping</span></div>
           <div class="stat"><strong>240<span style="font-size:13px"> Hz</span></strong><span>Monitor</span></div>
         </div>
-        <p class="note">Your 800 FPS while standing still in Creative is normal. Judge smoothness by busy fights, not idle Creative.</p>
+        <p class="note">Zero delay isn't possible, but local overhead can be reduced. Your 800 FPS while standing still in Creative isn't a useful target for fights.</p>
       </aside>
     </section>
 
@@ -94,15 +94,15 @@
       <div class="section-title"><div><div class="eyebrow">01 / Display and frames</div><h2>Your performance setup</h2></div><p>Use the same real match to compare changes.</p></div>
       <div class="grid">
         <article class="tile"><div class="icon" aria-hidden="true">▣</div><h3>Display</h3><p>Make sure your monitor is actually running at its full refresh rate.</p><ul class="list"><li><span class="check">✓</span>Windows refresh rate: 240 Hz</li><li><span class="check">✓</span>Fortnite: Fullscreen</li><li><span class="check">✓</span>V-Sync: Off</li></ul></article>
-        <article class="tile"><div class="icon" aria-hidden="true">↗</div><h3>Competitive video</h3><p>Keep the picture clear and avoid expensive effects.</p><ul class="list"><li><span class="check">✓</span>Performance Mode</li><li><span class="check">✓</span>Shadows and motion blur: Off</li><li><span class="check">✓</span>View distance: Medium or Far</li></ul></article>
-        <article class="tile"><div class="icon" aria-hidden="true">◉</div><h3>Frame cap</h3><p>You reported around 400 FPS in play, which is plenty for a 240 Hz display. The display shows up to 240 refreshes each second; extra FPS can still help input response.</p><ul class="list"><li><span class="check">✓</span>Keep V-Sync Off</li><li><span class="check">✓</span>Choose based on busy-match FPS</li><li><span class="check">✓</span>Don't tune around idle Creative FPS</li></ul></article>
+        <article class="tile"><div class="icon" aria-hidden="true">↗</div><h3>What the tool changes</h3><p>Download the PowerShell utility, run it in PowerShell, then choose option 1. It saves your current values before applying its profile.</p><ul class="list"><li><span class="check">✓</span>Windows Game Mode on</li><li><span class="check">✓</span>Background game capture off</li><li><span class="check">✓</span>High Performance plan if Windows offers it</li></ul><p style="margin-top:12px">Choose option 2 any time to restore the saved settings.</p></article>
+        <article class="tile"><div class="icon" aria-hidden="true">◉</div><h3>What to expect</h3><p>You reported around 400 FPS and 15 ms ping. The tool can reduce some local overhead, but it cannot guarantee more FPS or erase server/network latency.</p><ul class="list"><li><span class="check">✓</span>Restore returns saved Windows settings</li><li><span class="check">✓</span>High Performance may use more power and heat</li><li><span class="check">✓</span>Compare in a busy match</li></ul></article>
       </div>
     </section>
 
     <section class="section" id="controller">
       <div class="section-title"><div><div class="eyebrow">02 / Input</div><h2>Controller feel</h2></div><p>Small, repeatable changes beat random tweaks.</p></div>
       <div class="split">
-        <article class="callout"><span class="pill">Low-latency basics</span><h3 style="margin-top:12px">Keep the signal direct</h3><p>Use the controller by USB when possible. Keep Radeon Anti-Lag on in the Fortnite profile if it feels good, and avoid running multiple remappers at once.</p></article>
+        <article class="callout"><span class="pill">Low-latency basics</span><h3 style="margin-top:12px">Keep the signal direct</h3><p>Use the controller by USB when possible. Keep Radeon Anti-Lag on in the Fortnite profile if it feels good, and avoid running multiple remappers at once. The Windows tool does not alter controller drivers or polling.</p></article>
         <article class="callout blue"><span class="pill" style="color:var(--blue);background:#17283a">Stick settings</span><h3 style="margin-top:12px">Set deadzones to your pad</h3><p>Lower each deadzone until the stick starts drifting, then raise it just enough to stay still. Sensitivity is personal; change one value, then test it in the same Creative drill.</p></article>
       </div>
     </section>
