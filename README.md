@@ -37,6 +37,7 @@ In AMD Software, create a Fortnite game profile and try **Radeon Anti-Lag: On**.
 ## Controller baseline
 
 - Connect by USB for the first comparison. This removes wireless interference as a variable.
+- Set edit, reset, and pickup/interact with Fortnite's built-in controller bindings. Keep a bind to one game action; this project does not add gameplay macros.
 - Keep your current sensitivity at first. Make small changes and practice each one before judging it.
 - Lower stick deadzones only until drift appears, then raise them slightly until the sticks stay still.
 - Use Fortnite's built-in controller settings. Avoid stacking multiple remappers or controller utilities.
