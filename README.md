@@ -4,6 +4,8 @@
 
 The project website is `index.html`. To publish it with GitHub Pages, open the repository's **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, then save. GitHub documents the publishing options here: <https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site>.
 
+The website also includes a searchable, browse-only list of 264 setting names from the New World Tweaks catalog installed on this PC. `settings-catalog.json` stores the names and catalog metadata. The browser page does not apply those settings; the PowerShell utility below still applies only its reversible Windows gaming profile.
+
 A personal Fortnite optimization toolkit for Windows and controller. The goal is the lowest practical local input delay and highest stable FPS. No utility can guarantee zero latency or reduce the distance to an online game server.
 
 ## Windows utility

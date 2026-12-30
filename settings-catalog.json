@@ -1,0 +1,2378 @@
+[
+  {
+    "id": "i1",
+    "category": "input",
+    "name": "Remove mouse acceleration",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "i2",
+    "category": "input",
+    "name": "Shrink the mouse input buffer",
+    "sourceLabel": "safe",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "i3",
+    "category": "input",
+    "name": "Shrink the keyboard input buffer",
+    "sourceLabel": "safe",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "i4",
+    "category": "input",
+    "name": "Sharper system timer",
+    "sourceLabel": "safe",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "i6",
+    "category": "input",
+    "name": "Stop CPU cores parking",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "i7",
+    "category": "input",
+    "name": "Stop the accessibility shortcut pop-ups",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f1",
+    "category": "fps",
+    "name": "Hardware-accelerated GPU scheduling",
+    "sourceLabel": "note",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f2",
+    "category": "fps",
+    "name": "Enable Game Mode",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f3",
+    "category": "fps",
+    "name": "Give games priority over other work",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f4",
+    "category": "fps",
+    "name": "Lift the multimedia network throttle",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f5",
+    "category": "fps",
+    "name": "Switch to the high performance power plan",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f6",
+    "category": "fps",
+    "name": "Reserve less CPU for background tasks",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f7",
+    "category": "fps",
+    "name": "Turn off background game recording",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f8",
+    "category": "fps",
+    "name": "Stop Windows throttling apps it thinks are idle",
+    "sourceLabel": "note",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s1",
+    "category": "system",
+    "name": "Turn off window animations",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s2",
+    "category": "system",
+    "name": "Remove the menu open delay",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s3",
+    "category": "system",
+    "name": "Turn off transparency",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s4",
+    "category": "system",
+    "name": "Stop apps running in the background",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s5",
+    "category": "system",
+    "name": "Disable the startup delay",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s6",
+    "category": "system",
+    "name": "Turn off tips, suggestions and ads",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d1",
+    "category": "debloat",
+    "name": "Turn off SysMain (Superfetch)",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d2",
+    "category": "debloat",
+    "name": "Turn off Copilot",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d3",
+    "category": "debloat",
+    "name": "Turn off Widgets",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d4",
+    "category": "debloat",
+    "name": "Keep Bing out of Start search",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d5",
+    "category": "debloat",
+    "name": "Turn off Recall",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d6",
+    "category": "debloat",
+    "name": "Stop Edge running when it is closed",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d7",
+    "category": "debloat",
+    "name": "Remove preinstalled apps",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "n1",
+    "category": "network",
+    "name": "Stop sharing updates over your connection",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "n2",
+    "category": "network",
+    "name": "Send small packets immediately",
+    "sourceLabel": "note",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "n3",
+    "category": "network",
+    "name": "Use Cloudflare DNS",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "v1",
+    "category": "display",
+    "name": "Optimise windowed and borderless games",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "v2",
+    "category": "display",
+    "name": "Turn off multiplane overlay",
+    "sourceLabel": "note",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "v3",
+    "category": "display",
+    "name": "Stop the Xbox button opening Game Bar",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "t1",
+    "category": "storage",
+    "name": "Stop recording when files were last opened",
+    "sourceLabel": "safe",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "t2",
+    "category": "storage",
+    "name": "Stop creating short 8.3 file names",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "t3",
+    "category": "storage",
+    "name": "Turn off search indexing",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "t4",
+    "category": "storage",
+    "name": "Turn off hibernation",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p1",
+    "category": "privacy",
+    "name": "Send Microsoft the minimum diagnostic data",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p2",
+    "category": "privacy",
+    "name": "Turn off your advertising ID",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p3",
+    "category": "privacy",
+    "name": "Turn off tailored experiences",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p4",
+    "category": "privacy",
+    "name": "Turn off activity history",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p5",
+    "category": "privacy",
+    "name": "Turn off error reporting",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p6",
+    "category": "privacy",
+    "name": "Turn off the telemetry service",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p7",
+    "category": "privacy",
+    "name": "Stop feedback requests",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a1",
+    "category": "advanced",
+    "name": "Turn off memory integrity",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a2",
+    "category": "advanced",
+    "name": "Favour the window in front",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a3",
+    "category": "advanced",
+    "name": "Stop Windows Update replacing your drivers",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a4",
+    "category": "advanced",
+    "name": "No automatic restarts while you are signed in",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a5",
+    "category": "advanced",
+    "name": "Turn off Spectre and Meltdown protection",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "i8",
+    "category": "input",
+    "name": "Fastest keyboard repeat rate",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "i9",
+    "category": "input",
+    "name": "Shortest keyboard repeat delay",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "i10",
+    "category": "input",
+    "name": "Set Windows sensitivity to 6/11",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "i11",
+    "category": "input",
+    "name": "Flat mouse acceleration curves",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "i12",
+    "category": "input",
+    "name": "Stop apps resetting SendInput",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f9",
+    "category": "fps",
+    "name": "Ultimate Performance power plan",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f10",
+    "category": "fps",
+    "name": "Stop USB devices going to sleep",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f11",
+    "category": "fps",
+    "name": "Turn off fullscreen optimisations",
+    "sourceLabel": "note",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f12",
+    "category": "fps",
+    "name": "Make games respect your fullscreen choice",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f13",
+    "category": "fps",
+    "name": "MSI mode for the graphics card",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f14",
+    "category": "fps",
+    "name": "Turn off the dynamic tick",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f15",
+    "category": "fps",
+    "name": "Turn off Game DVR by policy",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f16",
+    "category": "fps",
+    "name": "Turn off Fast Startup",
+    "sourceLabel": "note",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "f17",
+    "category": "fps",
+    "name": "Turn off memory compression",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s7",
+    "category": "system",
+    "name": "Turn off Aero Peek",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s8",
+    "category": "system",
+    "name": "Turn off Aero Shake",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s9",
+    "category": "system",
+    "name": "Close hung programs without asking",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s10",
+    "category": "system",
+    "name": "Stop apps relaunching after sign-in",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s11",
+    "category": "system",
+    "name": "Stop lock screen tips and ads",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s12",
+    "category": "system",
+    "name": "Turn off Windows Spotlight on the lock screen",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s13",
+    "category": "system",
+    "name": "Stop Windows installing apps by itself",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s14",
+    "category": "system",
+    "name": "Stop manufacturer apps reinstalling",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s15",
+    "category": "system",
+    "name": "Stop preinstalled app promotions",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s16",
+    "category": "system",
+    "name": "Turn off consumer features",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s17",
+    "category": "system",
+    "name": "Turn off cloud-tailored content",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s18",
+    "category": "system",
+    "name": "Turn off account-linked suggestions",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s19",
+    "category": "system",
+    "name": "Turn off post-update setup screens",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s20",
+    "category": "system",
+    "name": "Turn off automatic maintenance",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s21",
+    "category": "system",
+    "name": "Stop the Store updating apps by itself",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "s22",
+    "category": "system",
+    "name": "Block background apps for every account",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d8",
+    "category": "debloat",
+    "name": "Turn off Cortana",
+    "sourceLabel": "safe",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d9",
+    "category": "debloat",
+    "name": "Keep web search out of the search box",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d10",
+    "category": "debloat",
+    "name": "No web results in Windows Search",
+    "sourceLabel": "safe",
+    "needs": "signout",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "d11",
+    "category": "debloat",
+    "name": "Uninstall OneDrive",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "n4",
+    "category": "network",
+    "name": "Remove the QoS bandwidth reserve",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "n5",
+    "category": "network",
+    "name": "Stop the network adapter power saving",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "n6",
+    "category": "network",
+    "name": "Turn off window scaling heuristics",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "n7",
+    "category": "network",
+    "name": "Stop caching failed DNS lookups",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "n8",
+    "category": "network",
+    "name": "Enable TCP window scaling",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "n9",
+    "category": "network",
+    "name": "Enable selective acknowledgements",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "n10",
+    "category": "network",
+    "name": "Keep DNS answers for a day",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "n11",
+    "category": "network",
+    "name": "Turn off the Network Data Usage driver",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "t5",
+    "category": "storage",
+    "name": "Turn off the prefetcher",
+    "sourceLabel": "note",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "t6",
+    "category": "storage",
+    "name": "Don't wipe the page file at shutdown",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "t7",
+    "category": "storage",
+    "name": "Keep TRIM enabled",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "t8",
+    "category": "storage",
+    "name": "Turn off scheduled defrag",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p8",
+    "category": "privacy",
+    "name": "Turn off the telemetry autologger",
+    "sourceLabel": "safe",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p9",
+    "category": "privacy",
+    "name": "Minimum telemetry, older policy key",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p10",
+    "category": "privacy",
+    "name": "Turn off Application Impact Telemetry",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p11",
+    "category": "privacy",
+    "name": "Turn off the app inventory",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p12",
+    "category": "privacy",
+    "name": "Turn off Steps Recorder data",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p13",
+    "category": "privacy",
+    "name": "Stop OneSettings downloads",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p14",
+    "category": "privacy",
+    "name": "Turn off handwriting collection",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p15",
+    "category": "privacy",
+    "name": "Turn off typing and speech personalisation",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p16",
+    "category": "privacy",
+    "name": "Turn off linguistic data collection",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p17",
+    "category": "privacy",
+    "name": "Turn off the Windows location provider",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p18",
+    "category": "privacy",
+    "name": "Turn off location services",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p19",
+    "category": "privacy",
+    "name": "Stop device metadata downloads",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "p20",
+    "category": "privacy",
+    "name": "Block telemetry hosts",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a6",
+    "category": "advanced",
+    "name": "Large system cache",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a7",
+    "category": "advanced",
+    "name": "Spread timers across cores",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a8",
+    "category": "advanced",
+    "name": "Keep the kernel in RAM",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a9",
+    "category": "advanced",
+    "name": "Serialise timer expiration",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a10",
+    "category": "advanced",
+    "name": "Turn off Connected Standby",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a11",
+    "category": "advanced",
+    "name": "Turn off Modern Standby",
+    "sourceLabel": "care",
+    "needs": "restart",
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a12",
+    "category": "advanced",
+    "name": "Defer feature updates for a year",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a13",
+    "category": "advanced",
+    "name": "Ask before downloading updates",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "a14",
+    "category": "advanced",
+    "name": "Stop Windows searching for drivers",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "ap1",
+    "category": "apps",
+    "name": "Remove Bing Weather",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap2",
+    "category": "apps",
+    "name": "Remove Bing News",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap3",
+    "category": "apps",
+    "name": "Remove Solitaire Collection",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap4",
+    "category": "apps",
+    "name": "Remove Clipchamp",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap5",
+    "category": "apps",
+    "name": "Remove Get Help",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap6",
+    "category": "apps",
+    "name": "Remove Maps",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap7",
+    "category": "apps",
+    "name": "Remove To Do",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap8",
+    "category": "apps",
+    "name": "Remove Power Automate",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap9",
+    "category": "apps",
+    "name": "Remove Feedback Hub",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap10",
+    "category": "apps",
+    "name": "Remove Mail and Calendar",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap11",
+    "category": "apps",
+    "name": "Remove the Xbox app",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap12",
+    "category": "apps",
+    "name": "Remove Xbox speech-to-text",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap13",
+    "category": "apps",
+    "name": "Remove Teams chat",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap14",
+    "category": "apps",
+    "name": "Remove Quick Assist",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap15",
+    "category": "apps",
+    "name": "Remove the Copilot app",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap16",
+    "category": "apps",
+    "name": "Remove Family Safety",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap17",
+    "category": "apps",
+    "name": "Remove the Bing Search app",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap18",
+    "category": "apps",
+    "name": "Remove Sticky Notes",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap19",
+    "category": "apps",
+    "name": "Remove 3D Viewer",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap20",
+    "category": "apps",
+    "name": "Remove Bing Finance",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap21",
+    "category": "apps",
+    "name": "Remove Bing Sports",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap22",
+    "category": "apps",
+    "name": "Remove Candy Crush Saga",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap23",
+    "category": "apps",
+    "name": "Remove Candy Crush Soda",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap24",
+    "category": "apps",
+    "name": "Remove the Cortana app",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap25",
+    "category": "apps",
+    "name": "Remove Dev Home",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap26",
+    "category": "apps",
+    "name": "Remove Disney+",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap27",
+    "category": "apps",
+    "name": "Remove Facebook",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap28",
+    "category": "apps",
+    "name": "Remove Tips",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap29",
+    "category": "apps",
+    "name": "Remove Journal",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap30",
+    "category": "apps",
+    "name": "Remove Mixed Reality Portal",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap31",
+    "category": "apps",
+    "name": "Remove Mobile Plans",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap32",
+    "category": "apps",
+    "name": "Remove Network Speed Test",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap33",
+    "category": "apps",
+    "name": "Remove the new Outlook",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap34",
+    "category": "apps",
+    "name": "Remove Office Hub",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap35",
+    "category": "apps",
+    "name": "Remove Paint 3D",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap36",
+    "category": "apps",
+    "name": "Remove People",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap37",
+    "category": "apps",
+    "name": "Remove Phone Link",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap38",
+    "category": "apps",
+    "name": "Remove Power BI",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap39",
+    "category": "apps",
+    "name": "Remove Prime Video",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap40",
+    "category": "apps",
+    "name": "Remove the Remote Desktop app",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap41",
+    "category": "apps",
+    "name": "Remove Skype",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap42",
+    "category": "apps",
+    "name": "Remove Sound Recorder",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap43",
+    "category": "apps",
+    "name": "Remove Spotify",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap44",
+    "category": "apps",
+    "name": "Remove TikTok",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap45",
+    "category": "apps",
+    "name": "Remove Wallet",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap46",
+    "category": "apps",
+    "name": "Remove Whiteboard",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap47",
+    "category": "apps",
+    "name": "Remove Xbox Game Bar",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "ap48",
+    "category": "apps",
+    "name": "Remove the Xbox Game Overlay",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": true,
+    "pick": false
+  },
+  {
+    "id": "sv1",
+    "category": "services",
+    "name": "Turn off the Print Spooler",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv2",
+    "category": "services",
+    "name": "Turn off Fax",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv3",
+    "category": "services",
+    "name": "Turn off Retail Demo",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv4",
+    "category": "services",
+    "name": "Turn off Remote Registry",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv5",
+    "category": "services",
+    "name": "Turn off Background Intelligent Transfer",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv6",
+    "category": "services",
+    "name": "Turn off Distributed Link Tracking",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv7",
+    "category": "services",
+    "name": "Turn off the Maps download manager",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv8",
+    "category": "services",
+    "name": "Turn off Geolocation",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv9",
+    "category": "services",
+    "name": "Turn off Parental Controls",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv10",
+    "category": "services",
+    "name": "Turn off the NetBIOS helper",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv11",
+    "category": "services",
+    "name": "Turn off Telephony",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv12",
+    "category": "services",
+    "name": "Turn off the Xbox services",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv13",
+    "category": "services",
+    "name": "Turn off Hyper-V guest services",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv14",
+    "category": "services",
+    "name": "Turn off Bluetooth",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv15",
+    "category": "services",
+    "name": "Turn off the Error Reporting service",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv16",
+    "category": "services",
+    "name": "Turn off the Compatibility Assistant",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv17",
+    "category": "services",
+    "name": "Turn off Media Player network sharing",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv18",
+    "category": "services",
+    "name": "Turn off Internet Connection Sharing",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv19",
+    "category": "services",
+    "name": "Turn off Routing and Remote Access",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv20",
+    "category": "services",
+    "name": "Turn off Certificate Propagation",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv21",
+    "category": "services",
+    "name": "Turn off the Smart Card service",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv22",
+    "category": "services",
+    "name": "Turn off Payments and NFC",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv23",
+    "category": "services",
+    "name": "Turn off the Phone service",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv24",
+    "category": "services",
+    "name": "Turn off Remote Desktop",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv25",
+    "category": "services",
+    "name": "Turn off the Connected Devices Platform",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv26",
+    "category": "services",
+    "name": "Turn off the Sensor services",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv27",
+    "category": "services",
+    "name": "Turn off Delivery Optimization",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv28",
+    "category": "services",
+    "name": "Turn off the Broadcast DVR service",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv29",
+    "category": "services",
+    "name": "Turn off the Diagnostic Policy Service",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv30",
+    "category": "services",
+    "name": "Turn off WAP Push routing",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv31",
+    "category": "services",
+    "name": "Turn off the AllJoyn Router",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv32",
+    "category": "services",
+    "name": "Turn off BranchCache",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv33",
+    "category": "services",
+    "name": "Turn off the Capture Service",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv34",
+    "category": "services",
+    "name": "Turn off the Connected Devices user service",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv35",
+    "category": "services",
+    "name": "Turn off contact indexing",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv36",
+    "category": "services",
+    "name": "Turn off the Data Usage service",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv37",
+    "category": "services",
+    "name": "Turn off the Device Picker",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv38",
+    "category": "services",
+    "name": "Turn off the Diagnostic Service Host",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv39",
+    "category": "services",
+    "name": "Turn off the Diagnostic System Host",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv40",
+    "category": "services",
+    "name": "Turn off the Diagnostics Hub collector",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv41",
+    "category": "services",
+    "name": "Turn off Function Discovery Provider Host",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv42",
+    "category": "services",
+    "name": "Turn off Function Discovery Resource Publication",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv43",
+    "category": "services",
+    "name": "Turn off the Messaging Service",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv44",
+    "category": "services",
+    "name": "Turn off the Portable Device Enumerator",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv45",
+    "category": "services",
+    "name": "Turn off printer notifications",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv46",
+    "category": "services",
+    "name": "Turn off Smart Card enumeration",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv47",
+    "category": "services",
+    "name": "Turn off the Smart Card removal policy",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv48",
+    "category": "services",
+    "name": "Turn off Sync Host",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv49",
+    "category": "services",
+    "name": "Turn off System Guard Runtime Monitor",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv50",
+    "category": "services",
+    "name": "Turn off the touch keyboard service",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv51",
+    "category": "services",
+    "name": "Turn off User Data Access",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv52",
+    "category": "services",
+    "name": "Turn off User Data Storage",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv53",
+    "category": "services",
+    "name": "Turn off the Wallet service",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv54",
+    "category": "services",
+    "name": "Turn off Wi-Fi Direct",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv55",
+    "category": "services",
+    "name": "Turn off Defender ATP",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv56",
+    "category": "services",
+    "name": "Turn off Windows Image Acquisition",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv57",
+    "category": "services",
+    "name": "Turn off the Insider service",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv58",
+    "category": "services",
+    "name": "Turn off Mobile Hotspot",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "sv59",
+    "category": "services",
+    "name": "Turn off Bluetooth audio transport",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "sv60",
+    "category": "services",
+    "name": "Turn off clipboard history",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k1",
+    "category": "tasks",
+    "name": "Stop the Application Impact agent",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k2",
+    "category": "tasks",
+    "name": "Stop automatic device join",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k3",
+    "category": "tasks",
+    "name": "Stop the Bluetooth cleanup task",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k4",
+    "category": "tasks",
+    "name": "Stop the Cloud Experience Host task",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k5",
+    "category": "tasks",
+    "name": "Stop the data usage task",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k6",
+    "category": "tasks",
+    "name": "Stop device information collection",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k7",
+    "category": "tasks",
+    "name": "Stop device user information collection",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k8",
+    "category": "tasks",
+    "name": "Stop the disk diagnostic collector",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k9",
+    "category": "tasks",
+    "name": "Stop the disk diagnostic resolver",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "k10",
+    "category": "tasks",
+    "name": "Stop disk footprint diagnostics",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k11",
+    "category": "tasks",
+    "name": "Stop queued error reports",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k12",
+    "category": "tasks",
+    "name": "Stop the Family Safety monitor",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k13",
+    "category": "tasks",
+    "name": "Stop the Family Safety refresh",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k14",
+    "category": "tasks",
+    "name": "Stop the feedback client",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k15",
+    "category": "tasks",
+    "name": "Stop feedback scenario downloads",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k16",
+    "category": "tasks",
+    "name": "Stop the kernel CEIP task",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k17",
+    "category": "tasks",
+    "name": "Stop the location action dialog",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k18",
+    "category": "tasks",
+    "name": "Stop location notifications",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k19",
+    "category": "tasks",
+    "name": "Stop Maps notifications",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k20",
+    "category": "tasks",
+    "name": "Stop Maps updates",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k21",
+    "category": "tasks",
+    "name": "Stop the compatibility patch database task",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k22",
+    "category": "tasks",
+    "name": "Stop power efficiency analysis",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k23",
+    "category": "tasks",
+    "name": "Stop the Program Data Updater",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k24",
+    "category": "tasks",
+    "name": "Stop the Push to Install login check",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k25",
+    "category": "tasks",
+    "name": "Stop Push to Install registration",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k26",
+    "category": "tasks",
+    "name": "Stop the RAS mobility manager",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k27",
+    "category": "tasks",
+    "name": "Stop retail demo cleanup",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k28",
+    "category": "tasks",
+    "name": "Stop scheduled diagnosis",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k29",
+    "category": "tasks",
+    "name": "Stop speech model downloads",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k30",
+    "category": "tasks",
+    "name": "Stop the startup app task",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k31",
+    "category": "tasks",
+    "name": "Stop time zone sync",
+    "sourceLabel": "note",
+    "needs": null,
+    "oneWay": false,
+    "pick": true
+  },
+  {
+    "id": "k32",
+    "category": "tasks",
+    "name": "Stop the USB CEIP task",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k33",
+    "category": "tasks",
+    "name": "Stop the Wi-Fi background task",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k34",
+    "category": "tasks",
+    "name": "Stop the WinINet cache task",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k35",
+    "category": "tasks",
+    "name": "Stop the CEIP consolidator",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k36",
+    "category": "tasks",
+    "name": "Stop the compatibility appraiser",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k37",
+    "category": "tasks",
+    "name": "Stop the WinSAT assessment",
+    "sourceLabel": "safe",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k38",
+    "category": "tasks",
+    "name": "Stop the update scheduled scan",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  },
+  {
+    "id": "k39",
+    "category": "tasks",
+    "name": "Stop Windows Update's scheduled start",
+    "sourceLabel": "care",
+    "needs": null,
+    "oneWay": false,
+    "pick": false
+  }
+]
