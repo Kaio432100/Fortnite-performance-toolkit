@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d13">
+  <meta name="description" content="A simple Fortnite PC performance and controller setup guide for Kaio's gaming rig.">
+  <title>Fortnite Performance Lab</title>
+  <style>
+    :root { color-scheme: dark; --bg:#090d13; --panel:#111821; --panel2:#151f2a; --line:#24313e; --text:#edf4f7; --muted:#91a1ad; --mint:#78f0c0; --blue:#75baff; --amber:#ffd37c; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:radial-gradient(ellipse at 78% 0%,#16263a 0,transparent 38%),var(--bg); color:var(--text); font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
+    a { color:inherit; }
+    .wrap { width:min(1100px,calc(100% - 40px)); margin:auto; }
+    header { border-bottom:1px solid #ffffff12; }
+    .top { height:72px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { display:flex; gap:11px; align-items:center; font-weight:750; letter-spacing:.01em; }
+    .mark { width:34px;height:34px;border-radius:11px;display:grid;place-items:center;color:#07120e;background:linear-gradient(135deg,var(--mint),#46b8df);font-weight:900; }
+    nav { display:flex; gap:22px; color:var(--muted); font-size:14px; }
+    nav a { text-decoration:none; } nav a:hover { color:var(--text); }
+    .hero { padding:72px 0 48px; display:grid; grid-template-columns:1.2fr .8fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--mint); font-size:12px; letter-spacing:.16em; text-transform:uppercase; font-weight:800; }
+    h1 { font-size:clamp(38px,6vw,68px); line-height:1.04; letter-spacing:-.055em; margin:14px 0 16px; max-width:700px; }
+    h1 span { color:var(--mint); }
+    .lede { color:#aab8c2; font-size:18px; max-width:610px; margin:0 0 26px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .button { display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--panel); }
+    .button.primary { color:#06140d;background:var(--mint);border-color:var(--mint); }
+    .hero-card { padding:22px; border:1px solid #344555; border-radius:18px; background:linear-gradient(145deg,#182532,#10171f 68%); box-shadow:0 22px 70px #0005; }
+    .card-head { display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px; }
+    .status { display:flex;align-items:center;gap:7px;color:var(--mint);font-weight:700; }
+    .dot { width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 13px var(--mint); }
+    .stats { display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px; }
+    .stat { background:#0b1118;border:1px solid #1e2b37;border-radius:12px;padding:15px 12px; }
+    .stat strong { display:block;font-size:23px;line-height:1.2;letter-spacing:-.04em; }
+    .stat span { color:var(--muted);font-size:12px; }
+    .note { margin:16px 0 0;padding:12px 14px;border-left:2px solid var(--mint);color:#b5c3ca;background:#0a1219;border-radius:0 8px 8px 0;font-size:13px; }
+    main { padding:10px 0 64px; }
+    .section { padding:35px 0;scroll-margin-top:20px; }
+    .section-title { display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:18px; }
+    h2 { margin:0;font-size:25px;letter-spacing:-.035em; }
+    .section-title p { margin:0;color:var(--muted);font-size:14px; }
+    .grid { display:grid;grid-template-columns:repeat(3,1fr);gap:14px; }
+    .tile { padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--panel); }
+    .tile .icon { display:grid;place-items:center;width:35px;height:35px;border-radius:10px;color:var(--mint);background:#173027;font-size:17px;margin-bottom:14px; }
+    h3 { margin:0 0 9px;font-size:17px; }
+    .tile p { margin:0;color:#a8b5be;font-size:14px; }
+    .list { list-style:none;padding:0;margin:14px 0 0;display:grid;gap:9px; }
+    .list li { display:flex;gap:10px;align-items:flex-start;color:#c5d0d6;font-size:14px; }
+    .check { color:var(--mint);font-weight:900; }
+    .split { display:grid;grid-template-columns:1fr 1fr;gap:14px; }
+    .callout { padding:21px;border-radius:14px;background:linear-gradient(130deg,#142b28,#111821 78%);border:1px solid #285244; }
+    .callout.blue { background:linear-gradient(130deg,#17283a,#111821 78%);border-color:#2c465f; }
+    .callout p { color:#b5c3ca;margin:8px 0 0;font-size:14px; }
+    .pill { display:inline-block;border-radius:99px;padding:4px 9px;font-size:11px;text-transform:uppercase;letter-spacing:.09em;font-weight:800;background:#173027;color:var(--mint); }
+    .copy-row { display:flex;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap; }
+    code { display:block;overflow-wrap:anywhere;padding:10px 12px;background:#080c11;border:1px solid #26323e;border-radius:8px;color:#d9e4e9;font-size:12px; }
+    button { cursor:pointer;color:var(--text);font:inherit; }
+    .small { padding:9px 12px;border-radius:8px;border:1px solid #314252;background:#1a2631;font-size:12px;font-weight:700; }
+    footer { border-top:1px solid #ffffff12;color:var(--muted);font-size:13px;padding:22px 0 34px; }
+    footer .wrap { display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap; }
+    @media(max-width:780px) { .hero { grid-template-columns:1fr;padding-top:48px; } .grid { grid-template-columns:1fr; } .split { grid-template-columns:1fr; } nav { gap:12px; } nav a:nth-child(2) { display:none; } }
+    @media(max-width:460px) { .wrap { width:min(calc(100% - 28px),1100px); } .top { height:62px; } .brand { font-size:14px; } nav { font-size:12px; } .stats { gap:6px; } .stat { padding:12px 8px; } .stat strong { font-size:20px; } .stat span { font-size:11px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="brand"><span class="mark">K</span><span>FORTNITE PERFORMANCE LAB</span></div>
+      <nav aria-label="Main navigation"><a href="#setup">Setup</a><a href="#controller">Controller</a><a href="#network">Network</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <div class="eyebrow">Your PC profile · Windows + Radeon</div>
+        <h1 id="title">Play smooth.<br><span>Keep it simple.</span></h1>
+        <p class="lede">A personal Fortnite setup page for fast frames, responsive controller play, and a steady connection.</p>
+        <div class="actions"><a class="button primary" href="#setup">View your setup <span aria-hidden="true">↓</span></a><a class="button" href="#network">Check connection</a></div>
+      </div>
+      <aside class="hero-card" aria-label="Current performance">
+        <div class="card-head"><span>YOUR CURRENT READINGS</span><span class="status"><i class="dot"></i> LOOKING GOOD</span></div>
+        <div class="stats">
+          <div class="stat"><strong>400</strong><span>FPS reported</span></div>
+          <div class="stat"><strong>15<span style="font-size:13px"> ms</span></strong><span>Ping</span></div>
+          <div class="stat"><strong>240<span style="font-size:13px"> Hz</span></strong><span>Monitor</span></div>
+        </div>
+        <p class="note">Your 800 FPS while standing still in Creative is normal. Judge smoothness by busy fights, not idle Creative.</p>
+      </aside>
+    </section>
+
+    <section class="section" id="setup">
+      <div class="section-title"><div><div class="eyebrow">01 / Display and frames</div><h2>Your performance setup</h2></div><p>Use the same real match to compare changes.</p></div>
+      <div class="grid">
+        <article class="tile"><div class="icon" aria-hidden="true">▣</div><h3>Display</h3><p>Make sure your monitor is actually running at its full refresh rate.</p><ul class="list"><li><span class="check">✓</span>Windows refresh rate: 240 Hz</li><li><span class="check">✓</span>Fortnite: Fullscreen</li><li><span class="check">✓</span>V-Sync: Off</li></ul></article>
+        <article class="tile"><div class="icon" aria-hidden="true">↗</div><h3>Competitive video</h3><p>Keep the picture clear and avoid expensive effects.</p><ul class="list"><li><span class="check">✓</span>Performance Mode</li><li><span class="check">✓</span>Shadows and motion blur: Off</li><li><span class="check">✓</span>View distance: Medium or Far</li></ul></article>
+        <article class="tile"><div class="icon" aria-hidden="true">◉</div><h3>Frame cap</h3><p>You reported around 400 FPS in play, which is plenty for a 240 Hz display. The display shows up to 240 refreshes each second; extra FPS can still help input response.</p><ul class="list"><li><span class="check">✓</span>Keep V-Sync Off</li><li><span class="check">✓</span>Choose based on busy-match FPS</li><li><span class="check">✓</span>Don't tune around idle Creative FPS</li></ul></article>
+      </div>
+    </section>
+
+    <section class="section" id="controller">
+      <div class="section-title"><div><div class="eyebrow">02 / Input</div><h2>Controller feel</h2></div><p>Small, repeatable changes beat random tweaks.</p></div>
+      <div class="split">
+        <article class="callout"><span class="pill">Low-latency basics</span><h3 style="margin-top:12px">Keep the signal direct</h3><p>Use the controller by USB when possible. Keep Radeon Anti-Lag on in the Fortnite profile if it feels good, and avoid running multiple remappers at once.</p></article>
+        <article class="callout blue"><span class="pill" style="color:var(--blue);background:#17283a">Stick settings</span><h3 style="margin-top:12px">Set deadzones to your pad</h3><p>Lower each deadzone until the stick starts drifting, then raise it just enough to stay still. Sensitivity is personal; change one value, then test it in the same Creative drill.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="network">
+      <div class="section-title"><div><div class="eyebrow">03 / Connection</div><h2>Ping is already solid</h2></div><p>15 ms is a strong result.</p></div>
+      <div class="split">
+        <article class="tile"><h3>Keep it stable</h3><ul class="list"><li><span class="check">✓</span>Use Ethernet when available</li><li><span class="check">✓</span>Choose your nearest matchmaking region</li><li><span class="check">✓</span>Pause large uploads and downloads while playing</li><li><span class="check">✓</span>Check packet loss in a live match if lag returns</li></ul><p style="margin-top:15px">A PC tweak cannot reliably lower the distance to a game server. If you stay near 15 ms with no packet loss, you're in good shape.</p></article>
+        <article class="tile"><h3>Optional connection check</h3><p>This script sends 50 ping requests to an Epic endpoint. It measures basic route stability, not the exact traffic used by a Fortnite match.</p><div class="copy-row"><code id="cmd">powershell -ExecutionPolicy Bypass -File .\scripts\Test-FortnitePing.ps1</code><button class="small" id="copy" type="button">Copy command</button></div><p id="copy-status" aria-live="polite" style="margin-top:9px;font-size:12px;min-height:18px"></p><p><a href="scripts/Test-FortnitePing.ps1" download style="color:var(--mint);font-size:13px">Download the PowerShell checker</a></p></article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>Made for Kaio · Fortnite PC Performance Toolkit</span><span>Independent fan-made project. Not affiliated with Epic Games.</span></div></footer>
+  <script>
+    const button = document.getElementById('copy');
+    const status = document.getElementById('copy-status');
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(document.getElementById('cmd').textContent);
+        status.textContent = 'Command copied.';
+      } catch {
+        status.textContent = 'Select and copy the command above.';
+      }
+    });
+  </script>
+</body>
+</html>

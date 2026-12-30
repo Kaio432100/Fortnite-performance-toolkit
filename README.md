@@ -1,6 +1,10 @@
 # Fortnite PC Tweaks
 
-A personal, safe baseline for Fortnite on Windows with an AMD Radeon RX 7700 XT and controller. The goal is stable frame pacing, responsive input, and a steadier home connection.
+## Website
+
+The project website is `index.html`. To publish it with GitHub Pages, open the repository's **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, then save. GitHub documents the publishing options here: <https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site>.
+
+A personal, safe baseline for Fortnite on Windows with an AMD Radeon RX 7700 series GPU and controller. The exact GPU model was not confirmed. The goal is stable frame pacing, responsive input, and a steadier home connection.
 
 ## Fortnite settings
 
